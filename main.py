@@ -43,7 +43,7 @@ def ask_question(req: QARequest):
         products.append(
             Product(
                 name=meta.get("name", "Unknown"),
-                price=meta.get("price", "N/A"),
+                price=str(meta.get("price", "N/A")),
                 category=meta.get("category", "N/A")
             )
         )

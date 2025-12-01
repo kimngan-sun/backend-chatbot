@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Quần chấm bi nữ",
+    "description": "Quần chấm bi nữ được làm từ chất liệu cao cấp, thiết kế thoải mái, dễ phối đồ, thích hợp cho đi chơi, đi học hoặc đi làm.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 317845,
+    "discount": 12,
+    "category": "Quần"
+  },
+  {
+    "id": 2,
+    "name": "Quần có dây rút",
+    "description": "Quần có dây rút làm từ vải mềm, thoáng mát, phù hợp cho mọi hoạt động hằng ngày, dễ điều chỉnh size nhờ dây rút tiện lợi.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 426712,
+    "discount": 5,
+    "category": "Quần"
+  },
+  {
+    "id": 3,
+    "name": "Quần công sở nữ",
+    "description": "Quần công sở nữ kiểu dáng thanh lịch, chất liệu vải mát, thích hợp cho môi trường văn phòng và các dịp trang trọng.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 181043,
+    "discount": 19,
+    "category": "Quần"
+  },
+  {
+    "id": 4,
+    "name": "Quần cạp cao nữ",
+    "description": "Quần cạp cao nữ giúp tôn dáng, chất liệu co giãn nhẹ, phù hợp với nhiều kiểu áo, dễ dàng phối đồ thời trang.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 278910,
+    "discount": 0,
+    "category": "Quần"
+  },
+  {
+    "id": 5,
+    "name": "Quần dài nữ",
+    "description": "Quần dài nữ chất liệu thoáng mát, kiểu dáng cổ điển, dễ mặc hàng ngày và đi chơi.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 489321,
+    "discount": 23,
+    "category": "Quần"
+  },
+  {
+    "id": 6,
+    "name": "Quần dài thun",
+    "description": "Quần dài thun co giãn, mềm mại, thích hợp cho tập luyện thể thao hoặc mặc ở nhà, tạo sự thoải mái tối đa.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 212004,
+    "discount": 6,
+    "category": "Quần"
+  },
+  {
+    "id": 7,
+    "name": "Quần dài thể thao",
+    "description": "Quần dài thể thao thiết kế năng động, vải thoáng khí, phù hợp cho các hoạt động thể thao ngoài trời hoặc phòng gym.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 347198,
+    "discount": 15,
+    "category": "Quần"
+  },
+  {
+    "id": 8,
+    "name": "Quần dây kéo",
+    "description": "Quần dây kéo với chi tiết tiện lợi, vải bền, dễ phối đồ, thích hợp mặc hàng ngày và các hoạt động năng động.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 255061,
+    "discount": 8,
+    "category": "Quần"
+  },
+  {
+    "id": 9,
+    "name": "Quần jean baggy",
+    "description": "Quần jean baggy nữ phong cách hiện đại, thoải mái, dễ phối áo, thích hợp đi học, đi chơi hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 489657,
+    "discount": 17,
+    "category": "Quần"
+  },
+  {
+    "id": 10,
+    "name": "Quần jean nữ ống rộng 2",
+    "description": "Quần jean nữ ống rộng, chất liệu denim bền, phong cách trẻ trung, thoải mái cho mọi hoạt động hàng ngày.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 331210,
+    "discount": 25,
+    "category": "Quần"
+  },
+  {
+    "id": 11,
+    "name": "Quần Jean nữ ống rộng",
+    "description": "Quần Jean nữ ống rộng, thiết kế thoải mái, chất liệu bền, phù hợp với nhiều kiểu áo và phong cách.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 397861,
+    "discount": 20,
+    "category": "Quần"
+  },
+  {
+    "id": 12,
+    "name": "Quần jean ôm nữ",
+    "description": "Quần jean ôm nữ tôn dáng, co giãn nhẹ, chất liệu denim cao cấp, dễ phối với áo thun hoặc áo sơ mi.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 262174,
+    "discount": 7,
+    "category": "Quần"
+  },
+  {
+    "id": 13,
+    "name": "Quần tây công sở",
+    "description": "Quần tây công sở nữ thanh lịch, chất liệu vải mềm, thích hợp cho môi trường văn phòng và các sự kiện trang trọng.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 332741,
+    "discount": 0,
+    "category": "Quần"
+  },
+  {
+    "id": 14,
+    "name": "Quần tây xanh",
+    "description": "Quần tây xanh nữ chất liệu thoáng mát, kiểu dáng hiện đại, dễ phối đồ công sở hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 219835,
+    "discount": 10,
+    "category": "Quần"
+  },
+  {
+    "id": 15,
+    "name": "Quần tây đen",
+    "description": "Quần tây đen nữ thanh lịch, phù hợp nhiều hoàn cảnh, chất liệu bền, kiểu dáng cổ điển dễ phối với áo sơ mi hoặc áo thun.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 448192,
+    "discount": 5,
+    "category": "Quần"
+  },
+  {
+    "id": 16,
+    "name": "Quần tây",
+    "description": "Quần tây nữ cơ bản, chất liệu vải mềm, dễ phối đồ công sở hoặc đi chơi, kiểu dáng cổ điển thanh lịch.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 271004,
+    "discount": 13,
+    "category": "Quần"
+  },
+  {
+    "id": 17,
+    "name": "Quần túi hộp",
+    "description": "Quần túi hộp nữ năng động, nhiều túi tiện lợi, chất liệu bền, thích hợp đi chơi hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 195876,
+    "discount": 9,
+    "category": "Quần"
+  },
+  {
+    "id": 18,
+    "name": "Quần đùi",
+    "description": "Quần đùi nữ co giãn, mát mẻ, phù hợp mặc ở nhà hoặc đi dạo, tạo cảm giác thoải mái tối đa.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 360215,
+    "discount": 4,
+    "category": "Quần"
+  },
+  {
+    "id": 19,
+    "name": "Quần đũi nữ",
+    "description": "Quần đũi nữ làm từ vải đũi nhẹ, thoáng mát, thích hợp cho mùa hè và đi chơi, tạo cảm giác dễ chịu khi mặc.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 283164,
+    "discount": 15,
+    "category": "Quần"
+  },
+  {
+    "id": 20,
+    "name": "Váy chữ A dài",
+    "description": "Váy chữ A dài nữ thanh lịch, chất liệu mềm mại, phù hợp đi làm, đi chơi hoặc dự tiệc, tạo dáng thon gọn.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 402981,
+    "discount": 18,
+    "category": "Váy"
+  },
+  {
+    "id": 21,
+    "name": "Váy chữ A ngắn",
+    "description": "Váy chữ A ngắn nữ nhẹ nhàng, thoáng mát, dễ phối đồ, phù hợp đi học, đi chơi hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 198674,
+    "discount": 6,
+    "category": "Váy"
+  },
+  {
+    "id": 22,
+    "name": "Váy dài công sở",
+    "description": "Váy dài công sở nữ thanh lịch, chất liệu mềm mịn, kiểu dáng phù hợp môi trường văn phòng, tạo dáng sang trọng.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 365429,
+    "discount": 22,
+    "category": "Váy"
+  },
+  {
+    "id": 23,
+    "name": "Váy hoa nhí",
+    "description": "Váy hoa nhí nữ dễ thương, chất liệu mát, họa tiết hoa nhỏ nhắn, thích hợp đi dạo phố hoặc đi chơi.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 274986,
+    "discount": 3,
+    "category": "Váy"
+  },
+  {
+    "id": 24,
+    "name": "Váy lụa công sở",
+    "description": "Váy lụa công sở nữ sang trọng, chất liệu lụa mềm mịn, thoải mái, phù hợp dự tiệc hoặc đi làm.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 411025,
+    "discount": 0,
+    "category": "Váy"
+  },
+  {
+    "id": 25,
+    "name": "Váy phong cách trẻ trung",
+    "description": "Váy phong cách trẻ trung, chất liệu mềm mại, thiết kế năng động, phù hợp cho tuổi teen hoặc đi chơi cùng bạn bè.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 386174,
+    "discount": 11,
+    "category": "Váy"
+  },
+  {
+    "id": 26,
+    "name": "Váy ôm công sở",
+    "description": "Váy ôm công sở nữ thanh lịch, chất liệu co giãn nhẹ, kiểu dáng ôm tôn dáng, phù hợp môi trường văn phòng.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 249103,
+    "discount": 9,
+    "category": "Váy"
+  },
+  {
+    "id": 27,
+    "name": "Áo balo nữ",
+    "description": "Áo balo nữ kiểu dáng trẻ trung, chất liệu vải mềm, phối dễ dàng với nhiều trang phục, thoải mái khi mặc.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 311287,
+    "discount": 7,
+    "category": "Áo"
+  },
+  {
+    "id": 28,
+    "name": "Áo croptop nữ",
+    "description": "Áo croptop nữ năng động, chất liệu mềm mại, kiểu dáng hiện đại, thích hợp phối cùng quần cạp cao hoặc váy ngắn.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 384209,
+    "discount": 16,
+    "category": "Áo"
+  },
+  {
+    "id": 29,
+    "name": "Áo hai dây bèo",
+    "description": "Áo hai dây bèo nữ nhẹ nhàng, chất liệu mềm, thích hợp mặc mùa hè, phối váy hoặc quần ngắn.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 273105,
+    "discount": 5,
+    "category": "Áo"
+  },
+  {
+    "id": 30,
+    "name": "Áo khoác nữ",
+    "description": "Áo khoác nữ phong cách, chất liệu vải bền, giữ ấm nhẹ, phù hợp mặc ngoài đi chơi hoặc đi học.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 425601,
+    "discount": 12,
+    "category": "Áo"
+  },
+  {
+    "id": 31,
+    "name": "Áo nữ tay dài",
+    "description": "Áo nữ tay dài chất liệu mềm, thoáng mát, kiểu dáng thanh lịch, phù hợp đi học hoặc đi làm.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 192743,
+    "discount": 8,
+    "category": "Áo"
+  },
+  {
+    "id": 32,
+    "name": "Áo nữ ôm dáng",
+    "description": "Áo nữ ôm dáng tôn body, chất liệu co giãn nhẹ, phối dễ dàng với quần hoặc váy, thích hợp đi chơi hoặc dự tiệc.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 318472,
+    "discount": 14,
+    "category": "Áo"
+  },
+  {
+    "id": 33,
+    "name": "Áo polo hiện đại",
+    "description": "Áo polo hiện đại nữ, chất liệu mềm mịn, kiểu dáng trẻ trung, phù hợp đi học, đi chơi hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 371065,
+    "discount": 10,
+    "category": "Áo"
+  },
+  {
+    "id": 34,
+    "name": "Áo polo nam",
+    "description": "Áo polo nam cổ điển, chất liệu cotton mềm, phong cách lịch sự, dễ phối quần jean hoặc quần tây.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 287459,
+    "discount": 6,
+    "category": "Áo"
+  },
+  {
+    "id": 35,
+    "name": "Áo polo ngắn tay",
+    "description": "Áo polo ngắn tay chất liệu thoáng mát, kiểu dáng trẻ trung, thích hợp đi học, đi chơi hoặc dạo phố.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 324176,
+    "discount": 9,
+    "category": "Áo"
+  },
+  {
+    "id": 36,
+    "name": "Áo polo nữ",
+    "description": "Áo polo nữ kiểu dáng thanh lịch, chất liệu mềm, phối dễ dàng với quần hoặc váy, thích hợp đi làm hoặc đi chơi.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 297182,
+    "discount": 8,
+    "category": "Áo"
+  },
+  {
+    "id": 37,
+    "name": "Áo sơ mi đen công sở",
+    "description": "Áo sơ mi đen công sở nữ thanh lịch, chất liệu mềm mịn, kiểu dáng phù hợp môi trường văn phòng.",
+    "color": "đen",
+    "sized": ["S","M","L"],
+    "price": 412073,
+    "discount": 0,
+    "category": "Áo"
+  },
+  {
+    "id": 38,
+    "name": "Áo thun basis nhiều màu",
+    "description": "Áo thun basis nhiều màu, chất liệu cotton mềm, phong cách trẻ trung, dễ phối đồ hàng ngày.",
+    "color": "nhiều màu",
+    "sized": ["S","M","L"],
+    "price": 213490,
+    "discount": 15,
+    "category": "Áo"
+  },
+  {
+    "id": 39,
+    "name": "Áo thun nam nâu",
+    "description": "Áo thun nam nâu cổ điển, chất liệu cotton thoáng mát, kiểu dáng basic dễ phối quần jean hoặc short.",
+    "color": "nâu",
+    "sized": ["S","M","L"],
+    "price": 276134,
+    "discount": 12,
+    "category": "Áo"
+  },
+  {
+    "id": 40,
+    "name": "Áo thun nam xanh mint",
+    "description": "Áo thun nam xanh mint, chất liệu mềm, kiểu dáng trẻ trung, dễ phối đồ đi học hoặc đi chơi.",
+    "color": "xanh mint",
+    "sized": ["S","M","L"],
+    "price": 381092,
+    "discount": 7,
+    "category": "Áo"
+  },
+  {
+    "id": 41,
+    "name": "Áo thun nữ hiện đại",
+    "description": "Áo thun nữ hiện đại, chất liệu cotton mềm mại, kiểu dáng năng động, thích hợp phối quần jean hoặc váy ngắn.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 248761,
+    "discount": 5,
+    "category": "Áo"
+  },
+  {
+    "id": 42,
+    "name": "Áo thun thể thao kẻ sọc",
+    "description": "Áo thun thể thao kẻ sọc, chất liệu co giãn, thoáng mát, thích hợp tập luyện hoặc mặc hằng ngày.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 361285,
+    "discount": 10,
+    "category": "Áo"
+  },
+  {
+    "id": 43,
+    "name": "Áo thun trắng năng động",
+    "description": "Áo thun trắng năng động, chất liệu cotton mềm, kiểu dáng basic, dễ phối đồ đi học, đi chơi hoặc thể thao.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 298104,
+    "discount": 12,
+    "category": "Áo"
+  },
+  {
+    "id": 44,
+    "name": "Áo thun đen basis",
+    "description": "Áo thun đen basis, chất liệu cotton mềm, thiết kế tối giản, dễ phối đồ hàng ngày, phù hợp nhiều phong cách.",
+    "color": "đen",
+    "sized": ["S","M","L"],
+    "price": 271983,
+    "discount": 9,
+    "category": "Áo"
+  },
+  {
+    "id": 45,
+    "name": "Áo thể thao thoáng khí",
+    "description": "Áo thể thao thoáng khí, chất liệu co giãn, mềm mại, thích hợp cho tập luyện, chạy bộ hoặc các hoạt động ngoài trời.",
+    "color": "trắng",
+    "sized": ["S","M","L"],
+    "price": 314270,
+    "discount": 8,
+    "category": "Áo"
+  }
+]

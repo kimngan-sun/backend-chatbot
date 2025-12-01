@@ -21,7 +21,7 @@ def get_llm_chain():
         model=MODEL_FILE,
         model_type='llama',
         config={
-            "max_new_tokens": 512,
+            "max_new_tokens": 256,
             "temperature": 0.01,
             "context_length": 4096,
             "stop": ["<|im_end|>", "<|im_start|>", "Hỏi:", "\n\n\n"],
